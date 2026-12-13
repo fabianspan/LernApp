@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+/* Long formulas scroll sideways instead of breaking the layout on phones */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+/* Tables in summaries scroll sideways on small screens */
+.prose table {
+  display: block;
+  overflow-x: auto;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+}

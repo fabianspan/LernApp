@@ -1,0 +1,15 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local settings
+.env
+!.env.example
+
+# Uploaded files and database
+data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
